@@ -14,7 +14,7 @@
   "dependencies": {
     "@babel/preset-env": "^7.28.5",
     "babel-plugin-inferno": "^6.8.4",
-    "hexo": "^7.3.0",
+    "hexo": "^8.1.1",
     "hexo-browsersync": "^0.3.0",
     "hexo-component-inferno": "^3.1.2",
     "hexo-deployer-git": "^4.0.0",
