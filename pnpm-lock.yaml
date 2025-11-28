@@ -72,8 +72,8 @@ importers:
         specifier: ^2.0.0-alpha.2
         version: 2.0.0-alpha.2(chokidar@3.6.0)
       inferno:
-        specifier: ^8.2.3
-        version: 8.2.3
+        specifier: ^9.0.5
+        version: 9.0.5
       inferno-create-element:
         specifier: ^8.2.3
         version: 8.2.3
@@ -1498,8 +1498,14 @@ packages:
   inferno-vnode-flags@8.2.3:
     resolution: {integrity: sha512-dfC0MIwFv9PCbZCUsuk9ISejFS3fKJODC0rZ/LjxxzE+OrCk+PMwPLsUnGU6O9/jbBnPACVz1BkACDf5LWgU5Q==}
 
+  inferno-vnode-flags@9.0.5:
+    resolution: {integrity: sha512-4gx7+L84dcDwThDzCV0TtOX3dkDKvy3MR6Kh7cpz/r/bHKKiJpgOnw6PActAQJkuwK1YpOla5tP7f0V3b4INRw==}
+
   inferno@8.2.3:
     resolution: {integrity: sha512-LMeRlCe+RlXw8kHCLyOWRk2PsZ3Fo4jkESyAR1g4FfPT48N78i11YhTVXW2ukCx5MFjv+qrfa73JzJWU9sg4CQ==}
+
+  inferno@9.0.5:
+    resolution: {integrity: sha512-1SHFowNePgU3jLgHqHB9owv9AmNNaAVhAE9QAOMqUDiOPh2H3sAGuQ5/6UEkc6LJSPm/ZARcvKeNOy3o9NClSw==}
 
   inflight@1.0.6:
     resolution: {integrity: sha512-k92I/b08q4wvFscXCLvqfsHCrjrF7yiXsQuIVvVE7N82W3+aqpzuUdBbfhWcy/FZR3/4IgflMgKLOsvPDrGCJA==}
@@ -4255,10 +4261,18 @@ snapshots:
 
   inferno-vnode-flags@8.2.3: {}
 
+  inferno-vnode-flags@9.0.5: {}
+
   inferno@8.2.3:
     dependencies:
       csstype: 3.2.3
       inferno-vnode-flags: 8.2.3
+      opencollective-postinstall: 2.0.3
+
+  inferno@9.0.5:
+    dependencies:
+      csstype: 3.2.3
+      inferno-vnode-flags: 9.0.5
       opencollective-postinstall: 2.0.3
 
   inflight@1.0.6:
