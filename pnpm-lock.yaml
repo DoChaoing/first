@@ -72,8 +72,8 @@ importers:
         specifier: ^2.0.0-alpha.2
         version: 2.0.0-alpha.2(chokidar@3.6.0)
       inferno:
-        specifier: ^8.2.3
-        version: 8.2.3
+        specifier: ^9.0.8
+        version: 9.0.8
       inferno-create-element:
         specifier: ^8.2.3
         version: 8.2.3
@@ -1498,8 +1498,14 @@ packages:
   inferno-vnode-flags@8.2.3:
     resolution: {integrity: sha512-dfC0MIwFv9PCbZCUsuk9ISejFS3fKJODC0rZ/LjxxzE+OrCk+PMwPLsUnGU6O9/jbBnPACVz1BkACDf5LWgU5Q==}
 
+  inferno-vnode-flags@9.0.8:
+    resolution: {integrity: sha512-vJRR1DhK16K7cV6+uDx4fUnKe9lxLZeHWnJ2kiPQchsqmMhKTq0rUQNHo5MUhBbKshY8eeECZAilyGLp2DdlGw==}
+
   inferno@8.2.3:
     resolution: {integrity: sha512-LMeRlCe+RlXw8kHCLyOWRk2PsZ3Fo4jkESyAR1g4FfPT48N78i11YhTVXW2ukCx5MFjv+qrfa73JzJWU9sg4CQ==}
+
+  inferno@9.0.8:
+    resolution: {integrity: sha512-ya48Cf83SrCSGNLTVwuh+c9cPMv3ZXRpQam7+MBN53miBuxXyp79G6wm6bi7qN2hT73pnvTeMy/DGBmk7OjKrQ==}
 
   inflight@1.0.6:
     resolution: {integrity: sha512-k92I/b08q4wvFscXCLvqfsHCrjrF7yiXsQuIVvVE7N82W3+aqpzuUdBbfhWcy/FZR3/4IgflMgKLOsvPDrGCJA==}
@@ -1768,6 +1774,7 @@ packages:
 
   moize@6.1.6:
     resolution: {integrity: sha512-vSKdIUO61iCmTqhdoIDrqyrtp87nWZUmBPniNjO0fX49wEYmyDO4lvlnFXiGcaH1JLE/s/9HbiK4LSHsbiUY6Q==}
+    deprecated: This library has been deprecated in favor of micro-memoize, which as-of version 5 incorporates most of the functionality that this library offers at nearly half the size and better speed.
 
   moment-timezone@0.5.48:
     resolution: {integrity: sha512-f22b8LV1gbTO2ms2j2z13MuPogNoh5UzxL3nzNAYKGraILnbGc9NEE6dyiiiLv46DGRb8A4kg8UKWLjPthxBHw==}
@@ -4255,10 +4262,18 @@ snapshots:
 
   inferno-vnode-flags@8.2.3: {}
 
+  inferno-vnode-flags@9.0.8: {}
+
   inferno@8.2.3:
     dependencies:
       csstype: 3.2.3
       inferno-vnode-flags: 8.2.3
+      opencollective-postinstall: 2.0.3
+
+  inferno@9.0.8:
+    dependencies:
+      csstype: 3.2.3
+      inferno-vnode-flags: 9.0.8
       opencollective-postinstall: 2.0.3
 
   inflight@1.0.6:
