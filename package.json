@@ -34,7 +34,7 @@
     "hexo-theme-landscape": "^1.0.0",
     "hexo-theme-tangyuxian": "^2.0.0-alpha.2",
     "inferno": "^8.2.3",
-    "inferno-create-element": "^8.2.3",
+    "inferno-create-element": "^9.0.10",
     "semver": "^7.7.3"
   }
 }
