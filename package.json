@@ -12,7 +12,7 @@
     "version": "7.3.0"
   },
   "dependencies": {
-    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-env": "^7.29.0",
     "babel-plugin-inferno": "^6.8.4",
     "hexo": "^7.3.0",
     "hexo-browsersync": "^0.3.0",
