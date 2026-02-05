@@ -35,6 +35,6 @@
     "hexo-theme-tangyuxian": "^2.0.0-alpha.2",
     "inferno": "^8.2.3",
     "inferno-create-element": "^8.2.3",
-    "semver": "^7.7.3"
+    "semver": "^7.7.4"
   }
 }
